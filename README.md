@@ -14,18 +14,18 @@ I build clean, scalable web applications with ASP.NET Core, React and SQL Server
 ## 📌 Featured sample projects
 
 - [aspnet-core-web-api-sample](https://github.com/ashishsingh-dotnet/aspnet-core-web-api-sample) — ASP.NET Core Web API with CRUD endpoints, validation and Swagger-ready structure
-- [react-dotnet-crud-app](https://github.com/ashishsingh-dotnet/react-dotnet-crud-app) — React front end consuming a .NET CRUD API
-- [sql-optimisation-scripts](https://github.com/ashishsingh-dotnet/sql-optimisation-scripts) — SQL Server scripts for indexing, execution-plan checks and slow-query fixes
-- [bug-fix-utilities](https://github.com/ashishsingh-dotnet/bug-fix-utilities) — Small C# / JavaScript utilities for common production bug patterns
+- [react-dotnet-crud-app](https://github.com/ashishsingh-dotnet/react-dotnet-crud-app) — React frontend with .NET API integration for employee / product management
+- [sql-server-query-optimisation-notes](https://github.com/ashishsingh-dotnet/sql-server-query-optimisation-notes) — Practical SQL Server indexing and query tuning examples
+- [shivpuri-11-stars-scoring](https://github.com/ashishsingh-dotnet/shivpuri-11-stars-scoring) — Ball-by-ball tennis-ball cricket scoring for our Shivpuri village matches: 30-player pool, toss, scorecard, stats and WhatsApp sharing (static HTML/CSS/JavaScript; [live demo](https://muse.ai/s/shivpuri-11-stars-scoring-cg7v0xtxdxwyxf8/b9FYePLr_fePvFQ8aX4lJcUqjcB9iNuxb-gPJzsmhqo))
 
-## 🌱 Currently
+## 🌱 Currently learning
 
-- Improving API performance, clean architecture and React component design
-- Open to collaborating on .NET + React projects
+- Advanced ASP.NET Core patterns (Clean Architecture, CQRS)
+- Azure deployment basics for .NET apps
 
-## 📫 Contact
+## 📫 Connect
 
 - GitHub: [@ashishsingh-dotnet](https://github.com/ashishsingh-dotnet)
-- Location: Greater Noida, India
+- LinkedIn: [Ashish Kumar Singh](https://www.linkedin.com/in/ashish-kumar-singh-0a1b2c3d)
 
-> All repositories here contain original sample code only — no confidential or client data.
+> Sample projects in this profile are learning/portfolio demos, not production client systems.
